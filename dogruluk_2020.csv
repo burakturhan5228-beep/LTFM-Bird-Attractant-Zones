@@ -1,0 +1,15 @@
+﻿Harita \ Referans;Water;Wetland;Impervious;Cultivated;Forest;Grass;Bare soil;Toplam;Kullanici dogrulugu
+Water;20;0;0;0;0;0;0;20;1,0
+Wetland;17;1;2;0;0;0;0;20;0,05
+Impervious;0;0;17;1;1;0;1;20;0,85
+Cultivated;0;0;0;20;0;0;0;20;1,0
+Forest;0;0;0;0;20;0;0;20;1,0
+Grass;0;2;6;1;4;6;1;20;0,3
+Bare soil;0;1;4;6;3;3;3;20;0,15
+Uretici dogrulugu;0,635;0,016;0,585;0,275;0,625;0,72;0,569
+
+Genel dogruluk (alan agirlikli);0,549
+Standart hata;0,041
+Genel dogruluk (agirliksiz);0,621
+Kappa;0,558
+n;140
